@@ -1,0 +1,8 @@
+requests
+colorama
+tqdm
+pycryptodome
+termcolor
+beautifulsoup4
+websocket-client
+aiohttp

@@ -1,0 +1,30 @@
+# Auto-generated build integrity manifest (do not edit)
+_manifest_version = '1.2.42'
+_MANIFEST_DIGEST = 'c0c52aa6d00592595ddc29d890861d76d8811712bda280c2c5e18a5684444f37'
+FILE_HASHES = {
+    'auto_update.py': 'e949e6f123ea10dae657e500f0466647e85b6c57c5a618ec7c3e81671971e048',
+    'new_domains_scanner.py': '8579abff21d5ac4c6c48fa5b9dbe2cad98ce4a1ccd9d43cbbf731fb725fb5ebf',
+    'packvm/__init__.py': '13f1f1998876af7a525f9fc10c1ed7d981e567b180adc327acf26685f5a0aa3b',
+    'packvm/aead.py': '840d18542cba1b1b387a8518f8f7e7de2e691a040d59a5f63d8e92634218e25e',
+    'packvm/ed25519.py': '0ddb1357d99ddf6b3b2f814775e536a9dfedf8902c4978a1bcc9e5c4ee5913f4',
+    'packvm/guard.py': 'd94240424f1abca9e4770431c448708fcced1c245711b1ea87ec628a7fe2bec5',
+    'packvm/hwbinding.py': '881c6090bc17ba2a5be99affd54fcdb3f0b4b6e9473ea1e493b04c3111a8fc4f',
+    'packvm/isa.py': '140a07cf1110af4f24db1898452a184c1b1c557bf53fca985ba941544125e52a',
+    'packvm/kex.py': 'd0678012da76e72f55a04ed295e11aeb929f43085a0697ba12801a3b861fb69d',
+    'packvm/mlkem.py': 'fab74ceb1f4bf36b3a88a0158504c7e9ca94ee209ebdccf017a272b6a167bb65',
+    'packvm/model.py': 'd9013fb8e56a2b63d5ec1d278b58a2105b9833dc379552471a12ab03af413ccf',
+    'packvm/pack.py': 'f6d8aab534e87f9c40afedba7773b5f31793c056438da082342d6d74d223d681',
+    'packvm/session.py': '6a24d932fca44c39ac6e23c09d50ab6ffee7912f8814deef18523a2f3ec5e92b',
+    'packvm/vm.py': 'd10d202a9fea037c0e691933e1a92d148f510411b0478a9d543399382293552a',
+    'packvm/whitebox.py': 'b217d78aef4bf2e443a3de44a84e852c42cbe835cea6dd6094e3ca36eb358b88',
+    'packvm/x25519.py': 'db9b88c388b7b3b05b1e6868999010bca980a5529110d1d4e8ed501d8ffce019',
+    'scanner.py': '0701acab6e0e58b27dc048446f5eb5665f38d578e1d889c55047bb2075f40973',
+    'security/__init__.py': 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855',
+    'security/core.py': '6e3f9320fdd6af0098cfdb6f00d6edfa78ae4c5e905520cdacd9018421953a64',
+    'security/license.py': 'aeaee0f06e59bf239693da10351b5b751389dcfb2dd263136da6e6fb9a57ea9f',
+    'security/policy_verify.py': '7e7783124dfa7405beaf2737d3f57f7122c0e031c5cfa432cb74173978fe835d',
+    'security/update_verify.py': '0ceec6ce57692cf406791b10d761dfafd3ca0923de9c8aacf03ee9310e31158f',
+    'v5_engine.py': '65b54302a0ccf80e41171f27a65c976f1fb878b7d25310a91b7fce134b8bd832',
+    'v6_engine.py': '5890ce1cd1594b8dd2cbdc1a96db89aa6629540221e61948885ab66460098515',
+    'v6_packed.py': '560ff247cb96ddcfb96297ea1641f6c0132e77f7fe4af18d03f0973d6d7b4829',
+}
