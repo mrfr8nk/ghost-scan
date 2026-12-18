@@ -498,6 +498,9 @@ def handle_cli_command(handler):
 import os as _os, json as _json
 
 def _find_access_json():
+    env = _os.environ.get('GHOSTSCAN_ACCESS_JSON')
+    if env and _os.path.exists(env):
+        return env
     here = _os.path.dirname(_os.path.abspath(__file__))
     for base in (here, _os.path.dirname(here)):
         p = _os.path.join(base, 'access.json')
@@ -517,7 +520,7 @@ def _load_codes():
         return {}, p
 
 def _used_codes():
-    p = _os.path.expanduser('~/.ghostscan/used.json')
+    p = _os.environ.get('GHOSTSCAN_USED_JSON') or _os.path.expanduser('~/.ghostscan/used.json')
     try:
         with open(p) as f:
             return set(_json.load(f).get('used', []))
@@ -525,7 +528,7 @@ def _used_codes():
         return set()
 
 def _mark_used(code):
-    p = _os.path.expanduser('~/.ghostscan/used.json')
+    p = _os.environ.get('GHOSTSCAN_USED_JSON') or _os.path.expanduser('~/.ghostscan/used.json')
     _os.makedirs(_os.path.dirname(p), exist_ok=True)
     try:
         with open(p) as f:
